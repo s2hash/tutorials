@@ -1,0 +1,10 @@
+{
+  "name": "simple-api-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple Node.js application to show multithreading in node.js",
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
+}
