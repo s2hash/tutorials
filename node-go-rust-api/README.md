@@ -53,9 +53,9 @@ A small CPU-heavy HTTP API (`/health`, `/vowel`, `/vowel-async`) that counts vow
    # or: MODE=async node node/server.js
    ```
 
-3. In a second terminal, run k6:
+3. In a second terminal, run k6 (writes `results/<route>.json` automatically):
    ```bash
-   PORT=3000 URL_PATH=/vowel k6 run --summary-export=results/node-sync.json k6/k6config.js
+   PORT=3000 URL_PATH=/vowel k6 run k6/k6config.js
    ```
 
 4. In a third terminal, watch `/health`:

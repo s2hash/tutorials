@@ -37,7 +37,7 @@ const server = http.createServer(async (req, res) => {
         return
     }
     res.writeHead(200, { 'Content-Type': 'text/plain' });
-    res.end(`vowels: ${count}\n`);
+    res.end(`${count}\n`);
   } catch (err) {
     res.writeHead(500, { 'Content-Type': 'text/plain' });
     res.end(`${err.message}\n`);
